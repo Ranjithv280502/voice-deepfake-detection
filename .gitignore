@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+voice_privacy_env/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model files (large)
+models/*.pt
+models/*.pth
+models/*.ckpt
+pretrained_models/
+
+# Data files (large datasets) - Download from Kaggle
+# Dataset: https://www.kaggle.com/datasets/abdallamohamed312/in-the-wild-audio-deepfake
+data/download_extracted/
+data/fake/
+data/real/
+data/download
+*.wav
+*.mp3
+*.flac
+*.m4a
+
+# Results (generated files)
+results/*.json
+results/*.png
+results/*.jpg
+results/explanations/
+results/embeddings/
+results/*.npy
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+*.docx
+dps draft.docx
+
+# Keep structure but ignore content
+!results/.gitkeep
+!data/.gitkeep
+!models/.gitkeep
+!pretrained_models/.gitkeep
+
